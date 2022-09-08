@@ -1,4 +1,4 @@
-## Code style:
+## Code style
 * Python - [PEP8](https://pythonworld.ru/osnovy/pep-8-rukovodstvo-po-napisaniyu-koda-na-python.html)
   * Spaces between math operators, after commas, etc.
   * **Max line length - 100 symbols**
@@ -13,7 +13,7 @@
 * JS - [JS Code style](https://learn.javascript.ru/coding-style)
 
 ***
-## Branches naming rules:
+## Branches naming rules
 * **master - production branch**
 * **develop - development branch (default)**
 * feature/feature_name-#123 (#123 is issue number)
